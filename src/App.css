@@ -1,0 +1,73 @@
+/* Full page center layout */
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+}
+
+/* Beautiful card */
+.counter-box {
+  background: #ffffff;
+  padding: 50px 60px;
+  width: 350px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+.counter-box:hover {
+  transform: translateY(-3px);
+}
+
+/* Heading */
+.counter-box h1 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+/* Counter number */
+.count {
+  font-size: 70px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* Buttons row */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Buttons */
+button {
+  width: 65px;
+  height: 65px;
+  background: #4a90e2;
+  border: none;
+  border-radius: 15px;
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+/* Hover effect */
+button:hover {
+  background: #3279c7;
+  transform: scale(1.07);
+}
+
+/* Active press effect */
+button:active {
+  transform: scale(0.9);
+}
